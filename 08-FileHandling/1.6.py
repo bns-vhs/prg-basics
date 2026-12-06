@@ -14,7 +14,7 @@ file_content = read_from_file('countries.txt')
 file_lines = file_content.splitlines()
 
 # sorts and prints the array
-file_lines.sort()
+file_lines = sorted(file_lines)
 
 for line in file_lines:
     print((line))
